@@ -1,0 +1,17 @@
+{
+  "target_chain": "B",
+  "target_observed_residues": 538,
+  "target_heavy_atoms": 4357,
+  "native_residue_contact_pairs_5A": 188,
+  "native_contact_residues_A": 68,
+  "native_contact_residues_B": 69,
+  "sasa_A_A2": 28452.65647466707,
+  "sasa_B_A2": 29027.902982188196,
+  "sasa_AB_A2": 51949.322946302054,
+  "total_delta_sasa_A2": 5531.236510553208,
+  "half_total_delta_sasa_A2": 2765.618255276604,
+  "B_burial_A2": 2749.680931826453,
+  "sasa_method": "ChimeraX analytic spheres_surface_area; Bondi heavy-atom radii C1.70 N1.55 O1.52 S1.80; probe1.40A; protein-only main comparison",
+  "canonical_sequence_length": 1032,
+  "missing_heavy_atom_residues": []
+}

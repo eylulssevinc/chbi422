@@ -1,0 +1,72 @@
+chain,resi,resname,reason,interpretation
+B,1,MET,mobile native N terminus; missing in reference chain A,evaluation mask; not an unsupported BindCraft JSON parameter
+B,2,ALA,mobile native N terminus; missing in reference chain A,evaluation mask; not an unsupported BindCraft JSON parameter
+B,3,PHE,mobile native N terminus; missing in reference chain A,evaluation mask; not an unsupported BindCraft JSON parameter
+B,4,THR,mobile native N terminus; missing in reference chain A,evaluation mask; not an unsupported BindCraft JSON parameter
+B,35,GLU,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,39,ASN,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,43,ALA,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,68,ASP,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,72,GLY,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,73,MET,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,81,VAL,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,87,SER,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,89,LYS,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,98,GLY,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,99,GLN,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,100,TYR,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,101,GLY,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,102,ASN,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,103,GLY,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,104,LEU,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,105,LYS,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,197,THR,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,261,LYS,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,263,GLN,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,277,TYR,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,427,LYS,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,445,GLU,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,446,HIS,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,449,GLN,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,452,LYS,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,453,ASP,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,483,LEU,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,486,LYS,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,487,ARG,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,488,ARG,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,489,ARG,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,490,ALA,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,491,MET,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,492,GLU,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,493,ILE,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,494,PRO,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,495,THR,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,497,ILE,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,498,GLN,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,499,CYS,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,502,CYS,cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,505,TRP,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,506,ARG,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,507,THR,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,508,LEU,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,509,PRO,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,510,PHE,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,519,TYR,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,520,PRO,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,521,ASP,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,522,THR,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,523,TRP,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,524,VAL,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,525,CYS,within 8A of unresolved loop/cropped C-terminal endpoint;cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,526,SER,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,527,MET,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,528,ASN,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,534,ASP,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,535,ARG,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,536,CYS,within 8A of unresolved loop/cropped C-terminal endpoint;cofactor coordination/pocket neighbourhood; protect ligand volume,evaluation mask; not an unsupported BindCraft JSON parameter
+B,537,GLU,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,538,ALA,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,548,GLY,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,549,THR,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,550,PHE,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter
+B,551,ARG,within 8A of unresolved loop/cropped C-terminal endpoint,evaluation mask; not an unsupported BindCraft JSON parameter

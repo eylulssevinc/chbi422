@@ -1,0 +1,18 @@
+[
+  {
+    "repository": "martinpacesa/BindCraft",
+    "commit": "7713aa0d0d351e4117a8befeb8541f3a8ebd3368",
+    "path": "functions/colabdesign_utils.py",
+    "url": "https://raw.githubusercontent.com/martinpacesa/BindCraft/7713aa0d0d351e4117a8befeb8541f3a8ebd3368/functions/colabdesign_utils.py",
+    "local_file": "logs/upstream_source_audit/BindCraft_source.txt",
+    "sha256": "151af44170f1450c01144d6a3b4f1becc7dfea86ba37eb0d3ee0c158d9e667d9"
+  },
+  {
+    "repository": "sokrypton/ColabDesign",
+    "commit": "8fd167defd1b0f98e29f00584ff4f3987e6935dc",
+    "path": "colabdesign/af/prep.py",
+    "url": "https://raw.githubusercontent.com/sokrypton/ColabDesign/8fd167defd1b0f98e29f00584ff4f3987e6935dc/colabdesign/af/prep.py",
+    "local_file": "logs/upstream_source_audit/ColabDesign_source.txt",
+    "sha256": "b2ebf1ccb2c8f8fd0cb65871fbc307f65fc32d582ffe2547f118c1102de6df38"
+  }
+]

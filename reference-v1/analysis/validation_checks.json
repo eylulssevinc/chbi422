@@ -1,0 +1,122 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "target residue count",
+      "passed": true,
+      "detail": 538
+    },
+    {
+      "check": "only B protein heavy atoms",
+      "passed": true,
+      "detail": 4357
+    },
+    {
+      "check": "author numbering and input atom order",
+      "passed": true,
+      "detail": "compared every retained atom"
+    },
+    {
+      "check": "source coordinate frame preserved",
+      "passed": true,
+      "detail": {
+        "max_coordinate_difference_A": 0.0
+      }
+    },
+    {
+      "check": "exact residue mask",
+      "passed": true,
+      "detail": "1-510,519-528,534-551"
+    },
+    {
+      "check": "cofactor identities",
+      "passed": true,
+      "detail": {
+        "atoms": 33
+      }
+    },
+    {
+      "check": "cofactor file protein matches input",
+      "passed": true,
+      "detail": "all 4357 protein heavy atoms identical"
+    },
+    {
+      "check": "native dimer frame matches target",
+      "passed": true,
+      "detail": "chain B exact match"
+    },
+    {
+      "check": "complete source heavy atoms",
+      "passed": true,
+      "detail": "standard amino acid heavy-atom inventories"
+    },
+    {
+      "check": "complete unique sequence map",
+      "passed": true,
+      "detail": "538 source-to-input correspondences"
+    },
+    {
+      "check": "patch A residue B15 correspondence",
+      "passed": true,
+      "detail": "THR"
+    },
+    {
+      "check": "patch A residue B18 correspondence",
+      "passed": true,
+      "detail": "TYR"
+    },
+    {
+      "check": "patch A residue B21 correspondence",
+      "passed": true,
+      "detail": "THR"
+    },
+    {
+      "check": "patch A residue B24 correspondence",
+      "passed": true,
+      "detail": "THR"
+    },
+    {
+      "check": "patch B residue B207 correspondence",
+      "passed": true,
+      "detail": "MET"
+    },
+    {
+      "check": "patch B residue B208 correspondence",
+      "passed": true,
+      "detail": "ASP"
+    },
+    {
+      "check": "patch B residue B227 correspondence",
+      "passed": true,
+      "detail": "GLU"
+    },
+    {
+      "check": "independent contact search",
+      "passed": true,
+      "detail": {
+        "native_residue_pairs": 188
+      }
+    },
+    {
+      "check": "translated noncontacting control",
+      "passed": true,
+      "detail": {
+        "min_distance_A": 904.8109378875788,
+        "total_delta_sasa_A2": -7.275957614183426e-12
+      }
+    },
+    {
+      "check": "self alignment",
+      "passed": true,
+      "detail": 4.059323288101521e-14
+    },
+    {
+      "check": "ChimeraX rendering completed",
+      "passed": true,
+      "detail": {
+        "status": "completed",
+        "figures": 6
+      }
+    }
+  ]
+}

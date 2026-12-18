@@ -1,0 +1,7 @@
+{
+  "python": "3.11.9",
+  "numpy": "1.26.4",
+  "chimerax": "1.12 (2026-06-12)",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "script": "scripts/prepare_reference.py"
+}

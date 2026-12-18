@@ -1,0 +1,210 @@
+[
+  {
+    "file": "raw/5OF9.cif",
+    "url": "https://files.rcsb.org/download/5OF9.cif",
+    "status": "downloaded",
+    "bytes": 2737389,
+    "sha256": "56852aef3be375190e8f3a835a16d90726c17fd9044b2e99652150cec6d1a4b5",
+    "retrieved_utc": "2026-12-17T13:15:15.032813+00:00"
+  },
+  {
+    "file": "raw/5OF9_assembly1.cif",
+    "url": "https://files.rcsb.org/download/5OF9-assembly1.cif",
+    "status": "downloaded",
+    "bytes": 2938001,
+    "sha256": "ec2db4b2ccac7b9f8861d61ca3643a88c75b19c4d48322e4ab1f5d4e114b80fb",
+    "retrieved_utc": "2026-12-17T13:15:16.117342+00:00"
+  },
+  {
+    "file": "raw/5OF9_entry.json",
+    "url": "https://data.rcsb.org/rest/v1/core/entry/5OF9",
+    "status": "downloaded",
+    "bytes": 15539,
+    "sha256": "01577515c33ab0809b3ce8afe1026477c52a82cbce8b3ea56cd10beb1b2c943e",
+    "retrieved_utc": "2026-12-17T13:15:16.824869+00:00"
+  },
+  {
+    "file": "raw/5OF9_entity1.json",
+    "url": "https://data.rcsb.org/rest/v1/core/polymer_entity/5OF9/1",
+    "status": "downloaded",
+    "bytes": 38096,
+    "sha256": "979083572a8b57ea005a00910b0fded9e629179e5f939e773b45a1252705ca6c",
+    "retrieved_utc": "2026-12-17T13:15:17.617859+00:00"
+  },
+  {
+    "file": "raw/9CDF.cif",
+    "url": "https://files.rcsb.org/download/9CDF.cif",
+    "status": "downloaded",
+    "bytes": 2000461,
+    "sha256": "0e3acdf3b08d0785e8a3742a1fe117035368fddaa9fe6c63eb4a11c92a076b07",
+    "retrieved_utc": "2026-12-17T13:15:18.741357+00:00"
+  },
+  {
+    "file": "raw/9CDF_assembly1.cif",
+    "url": "https://files.rcsb.org/download/9CDF-assembly1.cif",
+    "status": "downloaded",
+    "bytes": 1964418,
+    "sha256": "82f1750236ecb4504fa288b2a534aeaa2b49d91f41fdad1d458ceeec12db8f0e",
+    "retrieved_utc": "2026-12-17T13:15:20.986479+00:00"
+  },
+  {
+    "file": "raw/9CDF_entry.json",
+    "url": "https://data.rcsb.org/rest/v1/core/entry/9CDF",
+    "status": "downloaded",
+    "bytes": 11336,
+    "sha256": "bd3917879469411cab0033f7d438553363b8bb589976655b4c9c2455de8eeec0",
+    "retrieved_utc": "2026-12-17T13:15:21.435061+00:00"
+  },
+  {
+    "file": "raw/9CDF_entity1.json",
+    "url": "https://data.rcsb.org/rest/v1/core/polymer_entity/9CDF/1",
+    "status": "downloaded",
+    "bytes": 47292,
+    "sha256": "42f2fa6ae32a6a1b429ece05e716946aaf0ed542ea819d74e563ec8f69cf5a24",
+    "retrieved_utc": "2026-12-17T13:15:22.175689+00:00"
+  },
+  {
+    "file": "raw/9CDG.cif",
+    "url": "https://files.rcsb.org/download/9CDG.cif",
+    "status": "downloaded",
+    "bytes": 1088860,
+    "sha256": "654e2834309f314de548f5868cc4b7560b0daecd543ecca41c86de6c6d777706",
+    "retrieved_utc": "2026-12-17T13:15:23.226748+00:00"
+  },
+  {
+    "file": "raw/9CDG_assembly1.cif",
+    "url": "https://files.rcsb.org/download/9CDG-assembly1.cif",
+    "status": "downloaded",
+    "bytes": 1016846,
+    "sha256": "aedb75ae2bc4624de04e092c34368e4ff27117bc8715b112151c7323e6bf734a",
+    "retrieved_utc": "2026-12-17T13:15:24.153583+00:00"
+  },
+  {
+    "file": "raw/9CDG_entry.json",
+    "url": "https://data.rcsb.org/rest/v1/core/entry/9CDG",
+    "status": "downloaded",
+    "bytes": 11787,
+    "sha256": "6ee097f327056c669d8e92892f62191b723f79422e0a4b302cf87e2265181fbe",
+    "retrieved_utc": "2026-12-17T13:15:25.609817+00:00"
+  },
+  {
+    "file": "raw/9CDG_entity1.json",
+    "url": "https://data.rcsb.org/rest/v1/core/polymer_entity/9CDG/1",
+    "status": "downloaded",
+    "bytes": 46312,
+    "sha256": "0a4de6aac3a25124cf89fbd5d2c3c2d9d28119128ea02f07ec45c0649d8d0faf",
+    "retrieved_utc": "2026-12-17T13:15:27.417135+00:00"
+  },
+  {
+    "file": "raw/9CDI.cif",
+    "url": "https://files.rcsb.org/download/9CDI.cif",
+    "status": "downloaded",
+    "bytes": 1906535,
+    "sha256": "9e06827a2d9093c9b98d777277612abfaa0ace8e67c5c08e77fcc04242d202e8",
+    "retrieved_utc": "2026-12-17T13:15:28.282522+00:00"
+  },
+  {
+    "file": "raw/9CDI_assembly1.cif",
+    "url": "https://files.rcsb.org/download/9CDI-assembly1.cif",
+    "status": "downloaded",
+    "bytes": 1900732,
+    "sha256": "3a5f60425304b2c3f0e2061a72268780c5c59f35fd025ac4b90270c713f5787c",
+    "retrieved_utc": "2026-12-17T13:15:29.631684+00:00"
+  },
+  {
+    "file": "raw/9CDI_entry.json",
+    "url": "https://data.rcsb.org/rest/v1/core/entry/9CDI",
+    "status": "downloaded",
+    "bytes": 10953,
+    "sha256": "a39060c07bd7d54f7afb737541057c0244b027077c5567687aeeb962e2bf8f33",
+    "retrieved_utc": "2026-12-17T13:15:30.194461+00:00"
+  },
+  {
+    "file": "raw/9CDI_entity1.json",
+    "url": "https://data.rcsb.org/rest/v1/core/polymer_entity/9CDI/1",
+    "status": "downloaded",
+    "bytes": 37401,
+    "sha256": "24c86c94cbce6bd1b1ea236a961d2186e0d68dfb3063f9fe1184daba3bd6f1ca",
+    "retrieved_utc": "2026-12-17T13:15:31.938783+00:00"
+  },
+  {
+    "file": "raw/9CDJ.cif",
+    "url": "https://files.rcsb.org/download/9CDJ.cif",
+    "status": "downloaded",
+    "bytes": 1754165,
+    "sha256": "45bcfddc4bda48acb905131fb8515201cfe802c72efa38e829e39dd653a08e87",
+    "retrieved_utc": "2026-12-17T13:15:32.966676+00:00"
+  },
+  {
+    "file": "raw/9CDJ_assembly1.cif",
+    "url": "https://files.rcsb.org/download/9CDJ-assembly1.cif",
+    "status": "downloaded",
+    "bytes": 1741339,
+    "sha256": "4bfa401a1700a320f08a55ab5defb187f55a81d3527818be7461389dd156533f",
+    "retrieved_utc": "2026-12-17T13:15:34.020697+00:00"
+  },
+  {
+    "file": "raw/9CDJ_entry.json",
+    "url": "https://data.rcsb.org/rest/v1/core/entry/9CDJ",
+    "status": "downloaded",
+    "bytes": 10965,
+    "sha256": "d24096e964335a9b047465891b29c4cae13cb40fcedd873dddb88011e1c85138",
+    "retrieved_utc": "2026-12-17T13:15:34.520989+00:00"
+  },
+  {
+    "file": "raw/9CDJ_entity1.json",
+    "url": "https://data.rcsb.org/rest/v1/core/polymer_entity/9CDJ/1",
+    "status": "downloaded",
+    "bytes": 37401,
+    "sha256": "d29a5f920761e9582b2bce8e5556a0719692f5e7c0ea435c7758e66f34adae42",
+    "retrieved_utc": "2026-12-17T13:15:35.316576+00:00"
+  },
+  {
+    "file": "raw/9CDH.cif",
+    "url": "https://files.rcsb.org/download/9CDH.cif",
+    "status": "downloaded",
+    "bytes": 1854588,
+    "sha256": "7594857256547d989dfb1fdcb14dc93d9640ec96a5068e89429d84b30b768341",
+    "retrieved_utc": "2026-12-17T13:15:36.516121+00:00"
+  },
+  {
+    "file": "raw/9CDH_assembly1.cif",
+    "url": "https://files.rcsb.org/download/9CDH-assembly1.cif",
+    "status": "downloaded",
+    "bytes": 1811128,
+    "sha256": "7c3460aa8b8659abd05afce290dc0f7aa1251a030a5cb5b927afa1d5f830e188",
+    "retrieved_utc": "2026-12-17T13:15:37.595985+00:00"
+  },
+  {
+    "file": "raw/9CDH_entry.json",
+    "url": "https://data.rcsb.org/rest/v1/core/entry/9CDH",
+    "status": "downloaded",
+    "bytes": 11017,
+    "sha256": "e5df67291103dc8bbecfa7706958a01b3e72d110ff0d6f8ac649573c0cba8845",
+    "retrieved_utc": "2026-12-17T13:15:38.078354+00:00"
+  },
+  {
+    "file": "raw/9CDH_entity1.json",
+    "url": "https://data.rcsb.org/rest/v1/core/polymer_entity/9CDH/1",
+    "status": "downloaded",
+    "bytes": 47139,
+    "sha256": "a23190bef3b96e2f24d3d2d4d9c88802943ecf67643ba7ad0ade9e8a1e8654e2",
+    "retrieved_utc": "2026-12-17T13:15:38.862562+00:00"
+  },
+  {
+    "file": "raw/5OF9.pdb",
+    "url": "https://files.rcsb.org/download/5OF9.pdb",
+    "status": "downloaded",
+    "bytes": 2263545,
+    "sha256": "0ed72998a19348605e1f14c0ec96c550113342212a9dace18bcf7096c4344479",
+    "retrieved_utc": "2026-12-17T13:15:40.147207+00:00"
+  },
+  {
+    "file": "raw/Q9Y6X9.fasta",
+    "url": "https://rest.uniprot.org/uniprotkb/Q9Y6X9.fasta",
+    "status": "downloaded",
+    "bytes": 1129,
+    "sha256": "f73612c4c564d80cf5bb73df0e1b8eac2cc08aadff92c9ebcb22a6a26115e408",
+    "retrieved_utc": "2026-12-17T13:15:41.578596+00:00"
+  }
+]

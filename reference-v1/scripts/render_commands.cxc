@@ -1,0 +1,99 @@
+close all
+set bgColor white
+camera ortho
+lighting soft
+graphics silhouettes true
+open "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/5OF9_native_dimer_cofactors.pdb"
+hide #1 atoms
+cartoon #1
+color #1/A lightgray
+color #1/B cornflowerblue
+show #1:ANP,MG,ZN atoms
+color #1:ANP magenta
+color #1:MG lime
+color #1:ZN gold
+show #1/B:18 atoms
+color #1/B:18 orange
+label #1/B:18 residues
+wait 1
+view #1 orient pad 0.12
+save "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/01_native_dimer.png" width 1800 supersample 3
+save "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/native_dimer.cxs"
+open "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/MORC2_5OF9_B_protein.pdb"
+hide #1 models
+hide #2 atoms
+hide #2 cartoons
+surface #2
+color #2 lightgray
+color #2/B:15,18,21,24 orange
+color #2/B:207,208,227 purple
+view #2 zalign #1/A infrontof #2/B pad 0.12
+save "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/02_monomer_patches.png" width 1800 supersample 3
+show #2/B:15,18,21,24 atoms
+style #2/B:15,18,21,24 stick
+label #2/B:15 residues offset 0,0,2
+label #2/B:18 residues offset 0,0,2
+label #2/B:21 residues offset 0,0,2
+label #2/B:24 residues offset 0,0,2
+view #2/B:15,18,21,24 pad 0.35
+save "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_A_close.png" width 1800 supersample 3
+label delete #2/B:15,18,21,24
+hide #2/B:15,18,21,24 atoms
+show #2/B:207,208,227 atoms
+style #2/B:207,208,227 stick
+label #2/B:207 residues offset -3,2,2
+label #2/B:208 residues offset 2,-2,2
+label #2/B:227 residues offset 0,0,2
+view #2/B:207,208,227 pad 0.35
+save "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_B_close.png" width 1800 supersample 3
+label delete #2/B:207,208,227
+hide #2/B:207,208,227 atoms
+view #2 zalign #1/A infrontof #2/B
+save "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/monomer_patches.cxs"
+hide #2 surfaces
+cartoon #2
+show #2 cartoons
+color #2 cornflowerblue
+open "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDF_aligned_B_to_5OF9_B.pdb"
+hide #3 atoms
+cartoon #3/B
+show #3/B cartoons
+hide #3/A cartoons
+color #3 orange
+open "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDG_aligned_B_to_5OF9_B.pdb"
+hide #4 atoms
+cartoon #4/B
+show #4/B cartoons
+hide #4/A cartoons
+color #4 purple
+open "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDI_aligned_B_to_5OF9_B.pdb"
+hide #5 atoms
+cartoon #5/B
+show #5/B cartoons
+hide #5/A cartoons
+color #5 forestgreen
+open "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDJ_aligned_B_to_5OF9_B.pdb"
+hide #6 atoms
+cartoon #6/B
+show #6/B cartoons
+hide #6/A cartoons
+color #6 salmon
+wait 1
+view #2-6/B orient pad 0.12
+save "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/04_context_overlay.png" width 1800 supersample 3
+save "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/context_overlay.cxs"
+hide #3 models
+hide #4 models
+hide #5 models
+hide #6 models
+hide #2 cartoons
+show #2 surfaces
+color #2 lightgray
+color #2/B:510,519,528,534,551 red
+color #2/B:15,18,21,24 orange
+color #2/B:207,208,227 purple
+view #2 orient
+save "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/05_missing_region_endpoints.png" width 1800 supersample 3
+view #2 zalign #1/A infrontof #2/B
+color #2/B:510,519,528,534,551 lightgray
+save "/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/reference_v1_inspection.cxs"

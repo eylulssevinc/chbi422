@@ -1,0 +1,556 @@
+<html>
+<head>
+<meta charset='utf-8'>
+<title> ChimeraX Log </title>
+<script type="text/javascript">
+window.onload = function() {
+  cxlinks_base="https://www.rbvi.ucsf.edu/chimerax/docs/"
+  if(!window.navigator.userAgent.includes("ChimeraX")){
+    window.onclick = function(e){
+      if(e.target.tagName.toLowerCase()!="a")
+	return true;
+      var url=e.target.getAttribute("href").toLowerCase();
+      if(url.startsWith("help:")){
+	window.location.href = cxlinks_base + url.substring(5);
+	return false;
+      }
+      if(url.startsWith("cxcmd:")){
+	alert("This link only works in a ChimeraX browser and would execute a command.");
+	return false;
+      }
+      return true;
+    }
+    var ls=document.links;
+    for(var i=0;i<ls.length;i++){
+      var link=ls[i];
+      var url=link.getAttribute("href").toLowerCase();
+      if(url.startsWith("cxcmd:"))
+	link.style.color="darkred";
+    }
+  }
+};
+</script>
+<style>
+
+.cxcmd_as_doc {
+    display: inline;
+}
+.cxcmd_as_cmd {
+    display: none;
+}
+</style>
+</head>
+<body>
+<h1> ChimeraX Log </h1>
+You can double click a model&#x27;s Name or ID in the model panel to edit those fields<br>
+UCSF ChimeraX version: 1.12 (2026-06-12)<br>
+© 2016-2026 Regents of the University of California.  All rights reserved.<br>
+<a href="cxcmd:help help:credits.html">How to cite UCSF ChimeraX</a><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> 5of9</div><div class="cxcmd_as_cmd"><a href="cxcmd:open 5of9">open 5of9</a></div></div>
+<table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Summary of feedback from opening 5of9 fetched from pdb</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><i>notes</i></td>      <td style="background-color:Canvas">Fetching compressed mmCIF 5of9 from http://files.rcsb.org/download/5of9.cif<br>Fetching CCD ANP from https://files.wwpdb.org/pub/pdb/refdata/chem_comp/P/ANP/ANP.cif</td>    </tr>
+  </tbody>
+</table><br/><i>5of9</i> title:<br><b>Crystal structure of human MORC2 (residues 1-603)</b> <a href="cxcmd:log metadata #1">[more&nbsp;info...]</a><br><br/><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="3">Chain information for 5of9 #1</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+      <th>UniProt</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select /A:5-551">A</a> <a title="Select chain" href="cxcmd:select /B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #1/A#1/B">MORC family CW-type zinc finger protein 2</a></td>
+      <td style="text-align:center"><a title="Show annotations" href="cxcmd:open Q9Y6X9 from uniprot associate #1/A,B">MORC2_HUMAN</a> <a title="Select sequence" href="cxcmd:select #1/A,B:1-603">1-603</a></td>
+    </tr>
+  </tbody>
+</table><br/><table border=1 cellpadding=4 cellspacing=0>
+ <thead>
+  <tr>
+   <th>Non-standard residues in 5of9 #1</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td><a title="select residue" href="cxcmd:sel :ANP">ANP</a> &mdash; <a title="show residue info" href="https://www.rcsb.org/ligand/ANP">phosphoaminophosphonic acid-adenylate ester</a></td>
+  </tr>
+  <tr>
+   <td><a title="select residue" href="cxcmd:sel :MG">MG</a> &mdash; <a title="show residue info" href="https://www.rcsb.org/ligand/MG">magnesium ion</a></td>
+  </tr>
+  <tr>
+   <td><a title="select residue" href="cxcmd:sel :ZN">ZN</a> &mdash; <a title="show residue info" href="https://www.rcsb.org/ligand/ZN">zinc ion</a></td>
+  </tr>
+ </tbody>
+</table><br/>21 atoms have alternate locations.  Control/examine alternate locations with <b><a href="cxcmd:help help:user/tools/altlocexplorer.html">Altloc Explorer</a></b> [<a href="cxcmd:ui tool show 'Altloc Explorer'">start&nbsp;tool...</a>] or the <b><a href="cxcmd:help altlocs">altlocs</a></b> command.<br/>8700 atoms have anisotropic B-factors.  Depict anisotropic information with <b><a href="cxcmd:help help:user/tools/thermalellipsoids.html">Thermal Ellipsoids</a></b> [<a href="cxcmd:ui tool show 'Thermal Ellipsoids'">start&nbsp;tool...</a>] or the <b><a href="cxcmd:help aniso">aniso</a></b> command.<br/><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147484313<br>
+</p><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/runscript.html">runscript</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/fetch_sources.py</div><div class="cxcmd_as_cmd"><a href="cxcmd:runscript /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/fetch_sources.py">runscript /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/fetch_sources.py</a></div></div>5OF9.cif: downloaded<br>
+5OF9_assembly1.cif: downloaded<br>
+5OF9_entry.json: downloaded<br>
+5OF9_entity1.json: downloaded<br>
+9CDF.cif: downloaded<br>
+9CDF_assembly1.cif: downloaded<br>
+9CDF_entry.json: downloaded<br>
+9CDF_entity1.json: downloaded<br>
+9CDG.cif: downloaded<br>
+9CDG_assembly1.cif: downloaded<br>
+9CDG_entry.json: downloaded<br>
+9CDG_entity1.json: downloaded<br>
+9CDI.cif: downloaded<br>
+9CDI_assembly1.cif: downloaded<br>
+9CDI_entry.json: downloaded<br>
+9CDI_entity1.json: downloaded<br>
+9CDJ.cif: downloaded<br>
+9CDJ_assembly1.cif: downloaded<br>
+9CDJ_entry.json: downloaded<br>
+9CDJ_entity1.json: downloaded<br>
+9CDH.cif: downloaded<br>
+9CDH_assembly1.cif: downloaded<br>
+9CDH_entry.json: downloaded<br>
+9CDH_entity1.json: downloaded<br>
+5OF9.pdb: downloaded<br>
+Q9Y6X9.fasta: downloaded<br>
+Reference download pass complete. See logs/downloads.json.<br>
+<p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147484835<br>
+</p><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147484844<br>
+</p>[Repeated 1 time(s)]<p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147485171<br>
+</p>[Repeated 1 time(s)]<p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147485162<br>
+</p><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/runscript.html">runscript</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/render_reference.py</div><div class="cxcmd_as_cmd"><a href="cxcmd:runscript /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/render_reference.py">runscript /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/render_reference.py</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/close.html">close</a> all</div><div class="cxcmd_as_cmd"><a href="cxcmd:close all">close all</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/set.html">set</a> bgColor white</div><div class="cxcmd_as_cmd"><a href="cxcmd:set bgColor white">set bgColor white</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/camera.html">camera</a> ortho</div><div class="cxcmd_as_cmd"><a href="cxcmd:camera ortho">camera ortho</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/lighting.html">lighting</a> soft</div><div class="cxcmd_as_cmd"><a href="cxcmd:lighting soft">lighting soft</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/graphics.html#silhouettes">graphics silhouettes</a> true</div><div class="cxcmd_as_cmd"><a href="cxcmd:graphics silhouettes true">graphics silhouettes true</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/5OF9_native_dimer_cofactors.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/5OF9_native_dimer_cofactors.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/5OF9_native_dimer_cofactors.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 5OF9_native_dimer_cofactors.pdb #1</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select /A:5-551">A</a> <a title="Select chain" href="cxcmd:select /B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #1/A#1/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/>Computing secondary structure<br>
+<div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #1 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #1 atoms">hide #1 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #1</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #1">cartoon #1</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1/A lightgray</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1/A lightgray">color #1/A lightgray</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1/B cornflowerblue</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1/B cornflowerblue">color #1/B cornflowerblue</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #1:ANP,MG,ZN atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #1:ANP,MG,ZN atoms">show #1:ANP,MG,ZN atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1:ANP magenta</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1:ANP magenta">color #1:ANP magenta</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1:MG lime</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1:MG lime">color #1:MG lime</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1:ZN gold</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1:ZN gold">color #1:ZN gold</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #1/B:18 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #1/B:18 atoms">show #1/B:18 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1/B:18 orange</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1/B:18 orange">color #1/B:18 orange</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #1/B:18 residues</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #1/B:18 residues">label #1/B:18 residues</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #1 orient</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #1 orient">view #1 orient</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/01_native_dimer.png width 1800 height 1400 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/01_native_dimer.png width 1800 height 1400 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/01_native_dimer.png width 1800 height 1400 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/native_dimer.cxs</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/native_dimer.cxs">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/native_dimer.cxs</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/MORC2_5OF9_B_protein.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/MORC2_5OF9_B_protein.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/MORC2_5OF9_B_protein.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for MORC2_5OF9_B_protein.pdb #2</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #2/B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #2/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #1 models</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #1 models">hide #1 models</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2 atoms">hide #2 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2 cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2 cartoons">hide #2 cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/surface.html">surface</a> #2</div><div class="cxcmd_as_cmd"><a href="cxcmd:surface #2">surface #2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2 lightgray</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2 lightgray">color #2 lightgray</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:15,18,21,24 orange</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:15,18,21,24 orange">color #2/B:15,18,21,24 orange</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:207,208,227 purple</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:207,208,227 purple">color #2/B:207,208,227 purple</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2 zalign #1/A inFrontOf #2/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2 zalign #1/A inFrontOf #2/B">view #2 zalign #1/A inFrontOf #2/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/02_monomer_patches.png width 1800 height 1400 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/02_monomer_patches.png width 1800 height 1400 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/02_monomer_patches.png width 1800 height 1400 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #2/B:15,18,21,24 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #2/B:15,18,21,24 atoms">show #2/B:15,18,21,24 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/style.html">style</a> #2/B:15,18,21,24 stick</div><div class="cxcmd_as_cmd"><a href="cxcmd:style #2/B:15,18,21,24 stick">style #2/B:15,18,21,24 stick</a></div></div>Changed 33 atom styles<br>
+<div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:15,18,21,24 residues</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:15,18,21,24 residues">label #2/B:15,18,21,24 residues</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2/B:15,18,21,24 pad 0.35</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2/B:15,18,21,24 pad 0.35">view #2/B:15,18,21,24 pad 0.35</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_A_close.png width 1800 height 1400 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_A_close.png width 1800 height 1400 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_A_close.png width 1800 height 1400 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html#delete">label delete</a> #2/B:15,18,21,24</div><div class="cxcmd_as_cmd"><a href="cxcmd:label delete #2/B:15,18,21,24">label delete #2/B:15,18,21,24</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2/B:15,18,21,24 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2/B:15,18,21,24 atoms">hide #2/B:15,18,21,24 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #2/B:207,208,227 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #2/B:207,208,227 atoms">show #2/B:207,208,227 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/style.html">style</a> #2/B:207,208,227 stick</div><div class="cxcmd_as_cmd"><a href="cxcmd:style #2/B:207,208,227 stick">style #2/B:207,208,227 stick</a></div></div>Changed 25 atom styles<br>
+<div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:207,208,227 residues</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:207,208,227 residues">label #2/B:207,208,227 residues</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2/B:207,208,227 pad 0.35</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2/B:207,208,227 pad 0.35">view #2/B:207,208,227 pad 0.35</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_B_close.png width 1800 height 1400 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_B_close.png width 1800 height 1400 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_B_close.png width 1800 height 1400 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html#delete">label delete</a> #2/B:207,208,227</div><div class="cxcmd_as_cmd"><a href="cxcmd:label delete #2/B:207,208,227">label delete #2/B:207,208,227</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2/B:207,208,227 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2/B:207,208,227 atoms">hide #2/B:207,208,227 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2 zalign #1/A inFrontOf #2/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2 zalign #1/A inFrontOf #2/B">view #2 zalign #1/A inFrontOf #2/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/monomer_patches.cxs</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/monomer_patches.cxs">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/monomer_patches.cxs</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2 surfaces</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2 surfaces">hide #2 surfaces</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #2</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #2">cartoon #2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2 cornflowerblue</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2 cornflowerblue">color #2 cornflowerblue</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDF_aligned_B_to_5OF9_B.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDF_aligned_B_to_5OF9_B.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDF_aligned_B_to_5OF9_B.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 9CDF_aligned_B_to_5OF9_B.pdb #3</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #3/A:5-551">A</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #3/A">No description available</a></td>
+
+    </tr>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #3/B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #3/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #3 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #3 atoms">hide #3 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #3/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #3/B">cartoon #3/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #3/A cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #3/A cartoons">hide #3/A cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #3 orange</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #3 orange">color #3 orange</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDG_aligned_B_to_5OF9_B.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDG_aligned_B_to_5OF9_B.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDG_aligned_B_to_5OF9_B.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 9CDG_aligned_B_to_5OF9_B.pdb #4</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #4/A:4-551">A</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #4/A">No description available</a></td>
+
+    </tr>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #4/B:4-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #4/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #4 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #4 atoms">hide #4 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #4/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #4/B">cartoon #4/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #4/A cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #4/A cartoons">hide #4/A cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #4 purple</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #4 purple">color #4 purple</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDI_aligned_B_to_5OF9_B.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDI_aligned_B_to_5OF9_B.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDI_aligned_B_to_5OF9_B.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 9CDI_aligned_B_to_5OF9_B.pdb #5</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #5/A:5-551">A</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #5/A">No description available</a></td>
+
+    </tr>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #5/B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #5/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #5 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #5 atoms">hide #5 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #5/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #5/B">cartoon #5/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #5/A cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #5/A cartoons">hide #5/A cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #5 forestgreen</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #5 forestgreen">color #5 forestgreen</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDJ_aligned_B_to_5OF9_B.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDJ_aligned_B_to_5OF9_B.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDJ_aligned_B_to_5OF9_B.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 9CDJ_aligned_B_to_5OF9_B.pdb #6</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #6/A:5-551">A</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #6/A">No description available</a></td>
+
+    </tr>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #6/B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #6/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #6 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #6 atoms">hide #6 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #6/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #6/B">cartoon #6/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #6/A cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #6/A cartoons">hide #6/A cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #6 salmon</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #6 salmon">color #6 salmon</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2/B:15-24,207-227 pad 0.6</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2/B:15-24,207-227 pad 0.6">view #2/B:15-24,207-227 pad 0.6</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/log.html#save">log save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/logs/chimerax_render_log.html</div><div class="cxcmd_as_cmd"><a href="cxcmd:log save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/logs/chimerax_render_log.html">log save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/logs/chimerax_render_log.html</a></div></div><font color="darkred"><b>Traceback (most recent call last):<br>
+  File &quot;/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/render_reference.py&quot;, line 48, in &lt;module&gt;<br>
+    cmd(f&#x27;view {ms}/B:15-24,207-227 pad 0.6&#x27;)<br>
+  File &quot;/Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/render_reference.py&quot;, line 9, in cmd<br>
+    return run(session,s)<br>
+           ^^^^^^^^^^^^^^<br>
+  File &quot;/Applications/ChimeraX-1.12.app/Contents/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/chimerax/core/commands/run.py&quot;, line 49, in run<br>
+    results = command.run(text, log=log, return_json=return_json)<br>
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^<br>
+  File &quot;/Applications/ChimeraX-1.12.app/Contents/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/chimerax/core/commands/cli.py&quot;, line 3245, in run<br>
+    result = ci.function(session, **kw_args)<br>
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^<br>
+  File &quot;/Applications/ChimeraX-1.12.app/Contents/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/chimerax/std_commands/view.py&quot;, line 86, in view<br>
+    view_objects(objects, v, clip, cofr, pad)<br>
+  File &quot;/Applications/ChimeraX-1.12.app/Contents/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/chimerax/std_commands/view.py&quot;, line 101, in view_objects<br>
+    raise UserError(&#x27;No displayed objects specified.&#x27;)<br>
+chimerax.core.errors.UserError: No displayed objects specified.<br>
+<br>
+</b></font><font color="darkred"><b>Error opening python file /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/render_reference.py</b></font><br/>Computing secondary structure<br>
+[Repeated 4 time(s)]<p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147486868<br>
+</p>[Repeated 1 time(s)]<p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147486930<br>
+</p><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147487045<br>
+</p><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147487101<br>
+</p><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147486859<br>
+</p><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147487073<br>
+</p><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147486974<br>
+</p><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147488265<br>
+</p><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147488094<br>
+</p><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147488293<br>
+</p><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147488023<br>
+</p><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147488138<br>
+</p><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147488032<br>
+</p>[Repeated 1 time(s)]<p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147488209<br>
+</p><p style="color:darkgoldenrod">Called accessibilityLabel on invalid object:  2147488237<br>
+</p><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/runscript.html">runscript</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/render_reference.py</div><div class="cxcmd_as_cmd"><a href="cxcmd:runscript /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/render_reference.py">runscript /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/render_reference.py</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/close.html">close</a> all</div><div class="cxcmd_as_cmd"><a href="cxcmd:close all">close all</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/set.html">set</a> bgColor white</div><div class="cxcmd_as_cmd"><a href="cxcmd:set bgColor white">set bgColor white</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/camera.html">camera</a> ortho</div><div class="cxcmd_as_cmd"><a href="cxcmd:camera ortho">camera ortho</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/lighting.html">lighting</a> soft</div><div class="cxcmd_as_cmd"><a href="cxcmd:lighting soft">lighting soft</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/graphics.html#silhouettes">graphics silhouettes</a> true</div><div class="cxcmd_as_cmd"><a href="cxcmd:graphics silhouettes true">graphics silhouettes true</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/5OF9_native_dimer_cofactors.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/5OF9_native_dimer_cofactors.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/5OF9_native_dimer_cofactors.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 5OF9_native_dimer_cofactors.pdb #1</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select /A:5-551">A</a> <a title="Select chain" href="cxcmd:select /B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #1/A#1/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/>Computing secondary structure<br>
+<div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #1 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #1 atoms">hide #1 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #1</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #1">cartoon #1</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1/A lightgray</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1/A lightgray">color #1/A lightgray</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1/B cornflowerblue</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1/B cornflowerblue">color #1/B cornflowerblue</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #1:ANP,MG,ZN atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #1:ANP,MG,ZN atoms">show #1:ANP,MG,ZN atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1:ANP magenta</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1:ANP magenta">color #1:ANP magenta</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1:MG lime</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1:MG lime">color #1:MG lime</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1:ZN gold</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1:ZN gold">color #1:ZN gold</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #1/B:18 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #1/B:18 atoms">show #1/B:18 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1/B:18 orange</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1/B:18 orange">color #1/B:18 orange</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #1/B:18 residues</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #1/B:18 residues">label #1/B:18 residues</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/wait.html">wait</a> 1</div><div class="cxcmd_as_cmd"><a href="cxcmd:wait 1">wait 1</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #1 orient pad 0.12</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #1 orient pad 0.12">view #1 orient pad 0.12</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/01_native_dimer.png width 1800 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/01_native_dimer.png width 1800 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/01_native_dimer.png width 1800 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/native_dimer.cxs</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/native_dimer.cxs">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/native_dimer.cxs</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/MORC2_5OF9_B_protein.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/MORC2_5OF9_B_protein.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/MORC2_5OF9_B_protein.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for MORC2_5OF9_B_protein.pdb #2</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #2/B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #2/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #1 models</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #1 models">hide #1 models</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2 atoms">hide #2 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2 cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2 cartoons">hide #2 cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/surface.html">surface</a> #2</div><div class="cxcmd_as_cmd"><a href="cxcmd:surface #2">surface #2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2 lightgray</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2 lightgray">color #2 lightgray</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:15,18,21,24 orange</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:15,18,21,24 orange">color #2/B:15,18,21,24 orange</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:207,208,227 purple</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:207,208,227 purple">color #2/B:207,208,227 purple</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2 zalign #1/A inFrontOf #2/B pad 0.12</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2 zalign #1/A inFrontOf #2/B pad 0.12">view #2 zalign #1/A inFrontOf #2/B pad 0.12</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/02_monomer_patches.png width 1800 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/02_monomer_patches.png width 1800 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/02_monomer_patches.png width 1800 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #2/B:15,18,21,24 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #2/B:15,18,21,24 atoms">show #2/B:15,18,21,24 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/style.html">style</a> #2/B:15,18,21,24 stick</div><div class="cxcmd_as_cmd"><a href="cxcmd:style #2/B:15,18,21,24 stick">style #2/B:15,18,21,24 stick</a></div></div>Changed 33 atom styles<br>
+<div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:15 residues offset 0,0,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:15 residues offset 0,0,2">label #2/B:15 residues offset 0,0,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:18 residues offset 0,0,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:18 residues offset 0,0,2">label #2/B:18 residues offset 0,0,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:21 residues offset 0,0,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:21 residues offset 0,0,2">label #2/B:21 residues offset 0,0,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:24 residues offset 0,0,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:24 residues offset 0,0,2">label #2/B:24 residues offset 0,0,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2/B:15,18,21,24 pad 0.35</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2/B:15,18,21,24 pad 0.35">view #2/B:15,18,21,24 pad 0.35</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_A_close.png width 1800 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_A_close.png width 1800 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_A_close.png width 1800 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html#delete">label delete</a> #2/B:15,18,21,24</div><div class="cxcmd_as_cmd"><a href="cxcmd:label delete #2/B:15,18,21,24">label delete #2/B:15,18,21,24</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2/B:15,18,21,24 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2/B:15,18,21,24 atoms">hide #2/B:15,18,21,24 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #2/B:207,208,227 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #2/B:207,208,227 atoms">show #2/B:207,208,227 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/style.html">style</a> #2/B:207,208,227 stick</div><div class="cxcmd_as_cmd"><a href="cxcmd:style #2/B:207,208,227 stick">style #2/B:207,208,227 stick</a></div></div>Changed 25 atom styles<br>
+<div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:207 residues offset -3,2,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:207 residues offset -3,2,2">label #2/B:207 residues offset -3,2,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:208 residues offset 2,-2,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:208 residues offset 2,-2,2">label #2/B:208 residues offset 2,-2,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:227 residues offset 0,0,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:227 residues offset 0,0,2">label #2/B:227 residues offset 0,0,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2/B:207,208,227 pad 0.35</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2/B:207,208,227 pad 0.35">view #2/B:207,208,227 pad 0.35</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_B_close.png width 1800 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_B_close.png width 1800 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_B_close.png width 1800 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html#delete">label delete</a> #2/B:207,208,227</div><div class="cxcmd_as_cmd"><a href="cxcmd:label delete #2/B:207,208,227">label delete #2/B:207,208,227</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2/B:207,208,227 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2/B:207,208,227 atoms">hide #2/B:207,208,227 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2 zalign #1/A inFrontOf #2/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2 zalign #1/A inFrontOf #2/B">view #2 zalign #1/A inFrontOf #2/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/monomer_patches.cxs</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/monomer_patches.cxs">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/monomer_patches.cxs</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2 surfaces</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2 surfaces">hide #2 surfaces</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #2</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #2">cartoon #2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #2 cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #2 cartoons">show #2 cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2 cornflowerblue</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2 cornflowerblue">color #2 cornflowerblue</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDF_aligned_B_to_5OF9_B.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDF_aligned_B_to_5OF9_B.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDF_aligned_B_to_5OF9_B.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 9CDF_aligned_B_to_5OF9_B.pdb #3</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #3/A:5-551">A</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #3/A">No description available</a></td>
+
+    </tr>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #3/B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #3/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #3 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #3 atoms">hide #3 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #3/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #3/B">cartoon #3/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #3/B cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #3/B cartoons">show #3/B cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #3/A cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #3/A cartoons">hide #3/A cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #3 orange</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #3 orange">color #3 orange</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDG_aligned_B_to_5OF9_B.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDG_aligned_B_to_5OF9_B.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDG_aligned_B_to_5OF9_B.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 9CDG_aligned_B_to_5OF9_B.pdb #4</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #4/A:4-551">A</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #4/A">No description available</a></td>
+
+    </tr>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #4/B:4-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #4/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #4 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #4 atoms">hide #4 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #4/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #4/B">cartoon #4/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #4/B cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #4/B cartoons">show #4/B cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #4/A cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #4/A cartoons">hide #4/A cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #4 purple</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #4 purple">color #4 purple</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDI_aligned_B_to_5OF9_B.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDI_aligned_B_to_5OF9_B.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDI_aligned_B_to_5OF9_B.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 9CDI_aligned_B_to_5OF9_B.pdb #5</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #5/A:5-551">A</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #5/A">No description available</a></td>
+
+    </tr>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #5/B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #5/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #5 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #5 atoms">hide #5 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #5/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #5/B">cartoon #5/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #5/B cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #5/B cartoons">show #5/B cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #5/A cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #5/A cartoons">hide #5/A cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #5 forestgreen</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #5 forestgreen">color #5 forestgreen</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDJ_aligned_B_to_5OF9_B.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDJ_aligned_B_to_5OF9_B.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDJ_aligned_B_to_5OF9_B.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 9CDJ_aligned_B_to_5OF9_B.pdb #6</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #6/A:5-551">A</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #6/A">No description available</a></td>
+
+    </tr>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #6/B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #6/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #6 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #6 atoms">hide #6 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #6/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #6/B">cartoon #6/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #6/B cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #6/B cartoons">show #6/B cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #6/A cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #6/A cartoons">hide #6/A cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #6 salmon</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #6 salmon">color #6 salmon</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/wait.html">wait</a> 1</div><div class="cxcmd_as_cmd"><a href="cxcmd:wait 1">wait 1</a></div></div>Computing secondary structure<br>
+[Repeated 4 time(s)]<div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2/B:15-24,207-227 pad 0.6</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2/B:15-24,207-227 pad 0.6">view #2/B:15-24,207-227 pad 0.6</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/04_context_overlay.png width 1800 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/04_context_overlay.png width 1800 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/04_context_overlay.png width 1800 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/context_overlay.cxs</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/context_overlay.cxs">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/context_overlay.cxs</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #3 models</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #3 models">hide #3 models</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #4 models</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #4 models">hide #4 models</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #5 models</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #5 models">hide #5 models</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #6 models</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #6 models">hide #6 models</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2 cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2 cartoons">hide #2 cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #2 surfaces</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #2 surfaces">show #2 surfaces</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2 lightgray</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2 lightgray">color #2 lightgray</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:510,519,528,534,551 red</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:510,519,528,534,551 red">color #2/B:510,519,528,534,551 red</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:15,18,21,24 orange</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:15,18,21,24 orange">color #2/B:15,18,21,24 orange</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:207,208,227 purple</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:207,208,227 purple">color #2/B:207,208,227 purple</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2 orient</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2 orient">view #2 orient</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/05_missing_region_endpoints.png width 1800 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/05_missing_region_endpoints.png width 1800 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/05_missing_region_endpoints.png width 1800 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2 zalign #1/A inFrontOf #2/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2 zalign #1/A inFrontOf #2/B">view #2 zalign #1/A inFrontOf #2/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:510,519,528,534,551 lightgray</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:510,519,528,534,551 lightgray">color #2/B:510,519,528,534,551 lightgray</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/reference_v1_inspection.cxs</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/reference_v1_inspection.cxs">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/reference_v1_inspection.cxs</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/log.html#save">log save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/logs/chimerax_render_log.html</div><div class="cxcmd_as_cmd"><a href="cxcmd:log save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/logs/chimerax_render_log.html">log save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/logs/chimerax_render_log.html</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/runscript.html">runscript</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/render_reference.py</div><div class="cxcmd_as_cmd"><a href="cxcmd:runscript /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/render_reference.py">runscript /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/scripts/render_reference.py</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/close.html">close</a> all</div><div class="cxcmd_as_cmd"><a href="cxcmd:close all">close all</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/set.html">set</a> bgColor white</div><div class="cxcmd_as_cmd"><a href="cxcmd:set bgColor white">set bgColor white</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/camera.html">camera</a> ortho</div><div class="cxcmd_as_cmd"><a href="cxcmd:camera ortho">camera ortho</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/lighting.html">lighting</a> soft</div><div class="cxcmd_as_cmd"><a href="cxcmd:lighting soft">lighting soft</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/graphics.html#silhouettes">graphics silhouettes</a> true</div><div class="cxcmd_as_cmd"><a href="cxcmd:graphics silhouettes true">graphics silhouettes true</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/5OF9_native_dimer_cofactors.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/5OF9_native_dimer_cofactors.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/5OF9_native_dimer_cofactors.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 5OF9_native_dimer_cofactors.pdb #1</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select /A:5-551">A</a> <a title="Select chain" href="cxcmd:select /B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #1/A#1/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/>Computing secondary structure<br>
+<div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #1 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #1 atoms">hide #1 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #1</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #1">cartoon #1</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1/A lightgray</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1/A lightgray">color #1/A lightgray</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1/B cornflowerblue</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1/B cornflowerblue">color #1/B cornflowerblue</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #1:ANP,MG,ZN atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #1:ANP,MG,ZN atoms">show #1:ANP,MG,ZN atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1:ANP magenta</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1:ANP magenta">color #1:ANP magenta</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1:MG lime</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1:MG lime">color #1:MG lime</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1:ZN gold</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1:ZN gold">color #1:ZN gold</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #1/B:18 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #1/B:18 atoms">show #1/B:18 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #1/B:18 orange</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #1/B:18 orange">color #1/B:18 orange</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #1/B:18 residues</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #1/B:18 residues">label #1/B:18 residues</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/wait.html">wait</a> 1</div><div class="cxcmd_as_cmd"><a href="cxcmd:wait 1">wait 1</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #1 orient pad 0.12</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #1 orient pad 0.12">view #1 orient pad 0.12</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/01_native_dimer.png width 1800 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/01_native_dimer.png width 1800 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/01_native_dimer.png width 1800 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/native_dimer.cxs</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/native_dimer.cxs">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/native_dimer.cxs</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/MORC2_5OF9_B_protein.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/MORC2_5OF9_B_protein.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/prepared/MORC2_5OF9_B_protein.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for MORC2_5OF9_B_protein.pdb #2</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #2/B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #2/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #1 models</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #1 models">hide #1 models</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2 atoms">hide #2 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2 cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2 cartoons">hide #2 cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/surface.html">surface</a> #2</div><div class="cxcmd_as_cmd"><a href="cxcmd:surface #2">surface #2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2 lightgray</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2 lightgray">color #2 lightgray</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:15,18,21,24 orange</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:15,18,21,24 orange">color #2/B:15,18,21,24 orange</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:207,208,227 purple</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:207,208,227 purple">color #2/B:207,208,227 purple</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2 zalign #1/A inFrontOf #2/B pad 0.12</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2 zalign #1/A inFrontOf #2/B pad 0.12">view #2 zalign #1/A inFrontOf #2/B pad 0.12</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/02_monomer_patches.png width 1800 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/02_monomer_patches.png width 1800 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/02_monomer_patches.png width 1800 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #2/B:15,18,21,24 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #2/B:15,18,21,24 atoms">show #2/B:15,18,21,24 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/style.html">style</a> #2/B:15,18,21,24 stick</div><div class="cxcmd_as_cmd"><a href="cxcmd:style #2/B:15,18,21,24 stick">style #2/B:15,18,21,24 stick</a></div></div>Changed 33 atom styles<br>
+<div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:15 residues offset 0,0,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:15 residues offset 0,0,2">label #2/B:15 residues offset 0,0,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:18 residues offset 0,0,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:18 residues offset 0,0,2">label #2/B:18 residues offset 0,0,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:21 residues offset 0,0,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:21 residues offset 0,0,2">label #2/B:21 residues offset 0,0,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:24 residues offset 0,0,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:24 residues offset 0,0,2">label #2/B:24 residues offset 0,0,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2/B:15,18,21,24 pad 0.35</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2/B:15,18,21,24 pad 0.35">view #2/B:15,18,21,24 pad 0.35</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_A_close.png width 1800 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_A_close.png width 1800 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_A_close.png width 1800 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html#delete">label delete</a> #2/B:15,18,21,24</div><div class="cxcmd_as_cmd"><a href="cxcmd:label delete #2/B:15,18,21,24">label delete #2/B:15,18,21,24</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2/B:15,18,21,24 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2/B:15,18,21,24 atoms">hide #2/B:15,18,21,24 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #2/B:207,208,227 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #2/B:207,208,227 atoms">show #2/B:207,208,227 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/style.html">style</a> #2/B:207,208,227 stick</div><div class="cxcmd_as_cmd"><a href="cxcmd:style #2/B:207,208,227 stick">style #2/B:207,208,227 stick</a></div></div>Changed 25 atom styles<br>
+<div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:207 residues offset -3,2,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:207 residues offset -3,2,2">label #2/B:207 residues offset -3,2,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:208 residues offset 2,-2,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:208 residues offset 2,-2,2">label #2/B:208 residues offset 2,-2,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html">label</a> #2/B:227 residues offset 0,0,2</div><div class="cxcmd_as_cmd"><a href="cxcmd:label #2/B:227 residues offset 0,0,2">label #2/B:227 residues offset 0,0,2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2/B:207,208,227 pad 0.35</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2/B:207,208,227 pad 0.35">view #2/B:207,208,227 pad 0.35</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_B_close.png width 1800 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_B_close.png width 1800 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/03_patch_B_close.png width 1800 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/label.html#delete">label delete</a> #2/B:207,208,227</div><div class="cxcmd_as_cmd"><a href="cxcmd:label delete #2/B:207,208,227">label delete #2/B:207,208,227</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2/B:207,208,227 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2/B:207,208,227 atoms">hide #2/B:207,208,227 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2 zalign #1/A inFrontOf #2/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2 zalign #1/A inFrontOf #2/B">view #2 zalign #1/A inFrontOf #2/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/monomer_patches.cxs</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/monomer_patches.cxs">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/monomer_patches.cxs</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2 surfaces</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2 surfaces">hide #2 surfaces</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #2</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #2">cartoon #2</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #2 cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #2 cartoons">show #2 cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2 cornflowerblue</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2 cornflowerblue">color #2 cornflowerblue</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDF_aligned_B_to_5OF9_B.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDF_aligned_B_to_5OF9_B.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDF_aligned_B_to_5OF9_B.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 9CDF_aligned_B_to_5OF9_B.pdb #3</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #3/A:5-551">A</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #3/A">No description available</a></td>
+
+    </tr>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #3/B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #3/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #3 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #3 atoms">hide #3 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #3/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #3/B">cartoon #3/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #3/B cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #3/B cartoons">show #3/B cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #3/A cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #3/A cartoons">hide #3/A cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #3 orange</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #3 orange">color #3 orange</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDG_aligned_B_to_5OF9_B.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDG_aligned_B_to_5OF9_B.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDG_aligned_B_to_5OF9_B.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 9CDG_aligned_B_to_5OF9_B.pdb #4</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #4/A:4-551">A</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #4/A">No description available</a></td>
+
+    </tr>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #4/B:4-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #4/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #4 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #4 atoms">hide #4 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #4/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #4/B">cartoon #4/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #4/B cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #4/B cartoons">show #4/B cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #4/A cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #4/A cartoons">hide #4/A cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #4 purple</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #4 purple">color #4 purple</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDI_aligned_B_to_5OF9_B.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDI_aligned_B_to_5OF9_B.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDI_aligned_B_to_5OF9_B.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 9CDI_aligned_B_to_5OF9_B.pdb #5</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #5/A:5-551">A</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #5/A">No description available</a></td>
+
+    </tr>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #5/B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #5/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #5 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #5 atoms">hide #5 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #5/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #5/B">cartoon #5/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #5/B cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #5/B cartoons">show #5/B cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #5/A cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #5/A cartoons">hide #5/A cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #5 forestgreen</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #5 forestgreen">color #5 forestgreen</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/open.html">open</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDJ_aligned_B_to_5OF9_B.pdb</div><div class="cxcmd_as_cmd"><a href="cxcmd:open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDJ_aligned_B_to_5OF9_B.pdb">open /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/context/9CDJ_aligned_B_to_5OF9_B.pdb</a></div></div><table border=1 cellpadding=4 cellspacing=0>
+  <thead>
+    <tr>
+      <th colspan="2">Chain information for 9CDJ_aligned_B_to_5OF9_B.pdb #6</th>
+    </tr>
+    <tr>
+      <th>Chain</th>
+      <th>Description</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #6/A:5-551">A</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #6/A">No description available</a></td>
+
+    </tr>
+    <tr>
+      <td style="text-align:center"><a title="Select chain" href="cxcmd:select #6/B:1-551">B</a></td>
+      <td><a title="Show sequence" href="cxcmd:sequence chain #6/B">No description available</a></td>
+
+    </tr>
+  </tbody>
+</table><br/><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #6 atoms</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #6 atoms">hide #6 atoms</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/cartoon.html">cartoon</a> #6/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:cartoon #6/B">cartoon #6/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #6/B cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #6/B cartoons">show #6/B cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #6/A cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #6/A cartoons">hide #6/A cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #6 salmon</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #6 salmon">color #6 salmon</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/wait.html">wait</a> 1</div><div class="cxcmd_as_cmd"><a href="cxcmd:wait 1">wait 1</a></div></div>Computing secondary structure<br>
+[Repeated 4 time(s)]<div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2-6/B orient pad 0.12</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2-6/B orient pad 0.12">view #2-6/B orient pad 0.12</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/04_context_overlay.png width 1800 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/04_context_overlay.png width 1800 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/04_context_overlay.png width 1800 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/context_overlay.cxs</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/context_overlay.cxs">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/context_overlay.cxs</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #3 models</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #3 models">hide #3 models</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #4 models</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #4 models">hide #4 models</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #5 models</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #5 models">hide #5 models</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #6 models</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #6 models">hide #6 models</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html#hide">hide</a> #2 cartoons</div><div class="cxcmd_as_cmd"><a href="cxcmd:hide #2 cartoons">hide #2 cartoons</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/show.html">show</a> #2 surfaces</div><div class="cxcmd_as_cmd"><a href="cxcmd:show #2 surfaces">show #2 surfaces</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2 lightgray</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2 lightgray">color #2 lightgray</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:510,519,528,534,551 red</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:510,519,528,534,551 red">color #2/B:510,519,528,534,551 red</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:15,18,21,24 orange</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:15,18,21,24 orange">color #2/B:15,18,21,24 orange</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:207,208,227 purple</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:207,208,227 purple">color #2/B:207,208,227 purple</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2 orient</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2 orient">view #2 orient</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/05_missing_region_endpoints.png width 1800 supersample 3</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/05_missing_region_endpoints.png width 1800 supersample 3">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/05_missing_region_endpoints.png width 1800 supersample 3</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/view.html">view</a> #2 zalign #1/A inFrontOf #2/B</div><div class="cxcmd_as_cmd"><a href="cxcmd:view #2 zalign #1/A inFrontOf #2/B">view #2 zalign #1/A inFrontOf #2/B</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/color.html">color</a> #2/B:510,519,528,534,551 lightgray</div><div class="cxcmd_as_cmd"><a href="cxcmd:color #2/B:510,519,528,534,551 lightgray">color #2/B:510,519,528,534,551 lightgray</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/save.html">save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/reference_v1_inspection.cxs</div><div class="cxcmd_as_cmd"><a href="cxcmd:save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/reference_v1_inspection.cxs">save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/figures/reference_v1_inspection.cxs</a></div></div><div class="cxcmd"><div class="cxcmd_as_doc"><a href="help:user/commands/log.html#save">log save</a> /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/logs/chimerax_render_log.html</div><div class="cxcmd_as_cmd"><a href="cxcmd:log save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/logs/chimerax_render_log.html">log save /Users/eylul/Downloads/9OBN_comparison_20261128_134508_312691_results/MORC2/reference-v1/logs/chimerax_render_log.html</a></div></div></body>
+</html>

@@ -1,0 +1,6 @@
+pdb_id,chain,resi,icode,resname,chosen_alt,alternatives,reason
+5OF9,A,237,,ARG,A,A;B,highest mean occupancy; A wins ties
+9CDF,A,237,,ARG,B,A;B,highest mean occupancy; A wins ties
+9CDI,A,237,,ARG,A,A;B,highest mean occupancy; A wins ties
+9CDJ,A,237,,ARG,A,A;B,highest mean occupancy; A wins ties
+9CDH,A,237,,ARG,A,A;B,highest mean occupancy; A wins ties

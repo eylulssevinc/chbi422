@@ -1,0 +1,20 @@
+[
+  {
+    "patch": "A",
+    "hotspot_string": "B15,B18,B21,B24",
+    "CB_maximum_span_A": 15.293909441342981,
+    "native_burial_sum_A2": 312.3835253609416,
+    "monomer_sasa_sum_A2": 325.61433291947947,
+    "minimum_ANP_distance_A": 11.825546498999525,
+    "rationale": "Experiment-supported Y18 landmark with adjacent exposed threonine side chains on the native footprint; avoids making the nucleotide pocket the target."
+  },
+  {
+    "patch": "B",
+    "hotspot_string": "B207,B208,B227",
+    "CB_maximum_span_A": 12.433570565207727,
+    "native_burial_sum_A2": 220.15377760533153,
+    "monomer_sasa_sum_A2": 366.45145288867195,
+    "minimum_ANP_distance_A": 24.754916703556084,
+    "rationale": "Compact exposed M207/D208/E227 patch on the native partner footprint. D208 contacts the partner CC1 base; offers a spatially distinct approach farther from ANP."
+  }
+]

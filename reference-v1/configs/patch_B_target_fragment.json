@@ -1,0 +1,5 @@
+{
+  "starting_pdb": "prepared/MORC2_5OF9_B_protein.pdb",
+  "chains": "B",
+  "target_hotspot_residues": "B207,B208,B227"
+}

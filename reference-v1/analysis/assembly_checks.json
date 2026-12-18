@@ -1,0 +1,80 @@
+[
+  {
+    "pdb_id": "5OF9",
+    "asymmetric_unit_protein_atoms": 8700,
+    "assembly1_protein_atoms": 8700,
+    "max_coordinate_difference_A": 0.0,
+    "assembly_generation": [
+      {
+        "assembly_id": "1",
+        "oper_expression": "1",
+        "asym_id_list": "A,B,C,D,E,F,G,H,I,J"
+      }
+    ]
+  },
+  {
+    "pdb_id": "9CDF",
+    "asymmetric_unit_protein_atoms": 8203,
+    "assembly1_protein_atoms": 8203,
+    "max_coordinate_difference_A": 0.0005000000000023874,
+    "assembly_generation": [
+      {
+        "assembly_id": "1",
+        "oper_expression": "1",
+        "asym_id_list": "A,B,C,D,E,F,G,H"
+      }
+    ]
+  },
+  {
+    "pdb_id": "9CDG",
+    "asymmetric_unit_protein_atoms": 8125,
+    "assembly1_protein_atoms": 8125,
+    "max_coordinate_difference_A": 0.0005000000000023874,
+    "assembly_generation": [
+      {
+        "assembly_id": "1",
+        "oper_expression": "1",
+        "asym_id_list": "A,B,C,D,E,F,G,H,I"
+      }
+    ]
+  },
+  {
+    "pdb_id": "9CDI",
+    "asymmetric_unit_protein_atoms": 8203,
+    "assembly1_protein_atoms": 8203,
+    "max_coordinate_difference_A": 0.0005000000000023874,
+    "assembly_generation": [
+      {
+        "assembly_id": "1",
+        "oper_expression": "1",
+        "asym_id_list": "A,B,C,D,E,F,G,H"
+      }
+    ]
+  },
+  {
+    "pdb_id": "9CDJ",
+    "asymmetric_unit_protein_atoms": 7514,
+    "assembly1_protein_atoms": 7514,
+    "max_coordinate_difference_A": 0.0005000000000023874,
+    "assembly_generation": [
+      {
+        "assembly_id": "1",
+        "oper_expression": "1",
+        "asym_id_list": "A,B,C,D,E,F,G,H"
+      }
+    ]
+  },
+  {
+    "pdb_id": "9CDH",
+    "asymmetric_unit_protein_atoms": 7550,
+    "assembly1_protein_atoms": 7550,
+    "max_coordinate_difference_A": 0.0005000000000023874,
+    "assembly_generation": [
+      {
+        "assembly_id": "1",
+        "oper_expression": "1",
+        "asym_id_list": "A,B,C,D,E,F,G,H"
+      }
+    ]
+  }
+]

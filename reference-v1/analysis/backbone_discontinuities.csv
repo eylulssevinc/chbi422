@@ -1,0 +1,5 @@
+chain,left_resi,right_resi,C_to_N_A,reason
+A,321,329,9.141297555598987,numbering_gap
+A,514,519,4.155881976187485,numbering_gap
+B,510,519,15.122188796599524,numbering_gap
+B,528,534,6.765740535965005,numbering_gap

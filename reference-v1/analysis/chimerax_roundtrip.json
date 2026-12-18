@@ -1,0 +1,54 @@
+[
+  {
+    "file": "MORC2_5OF9_B_protein.pdb",
+    "chains": [
+      "B"
+    ],
+    "residues": 538,
+    "atoms": 4357,
+    "chain_sequences": {
+      "B": 551
+    },
+    "passed": true
+  },
+  {
+    "file": "MORC2_5OF9_B_cofactors.pdb",
+    "chains": [
+      "B"
+    ],
+    "residues": 541,
+    "atoms": 4390,
+    "chain_sequences": {
+      "B": 551
+    },
+    "passed": true
+  },
+  {
+    "file": "5OF9_native_dimer_protein.pdb",
+    "chains": [
+      "A",
+      "B"
+    ],
+    "residues": 1074,
+    "atoms": 8700,
+    "chain_sequences": {
+      "A": 551,
+      "B": 551
+    },
+    "passed": true
+  },
+  {
+    "file": "5OF9_native_dimer_cofactors.pdb",
+    "chains": [
+      "A",
+      "B"
+    ],
+    "residues": 1080,
+    "atoms": 8766,
+    "chain_sequences": {
+      "A": 551,
+      "B": 551
+    },
+    "passed": true
+  }
+]
