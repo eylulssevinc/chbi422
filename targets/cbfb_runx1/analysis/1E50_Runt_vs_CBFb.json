@@ -1,0 +1,35 @@
+{
+  "structure": "targets/cbfb_runx1/raw/1E50.cif",
+  "target_chain": "C",
+  "partner_chains": [
+    "D"
+  ],
+  "contact_cutoff_angstrom": 5.0,
+  "target_residues_observed": 125,
+  "interface_residues": 19,
+  "buried_area_target_side_A2": 960.6,
+  "mean_interface_hydropathy": -1.32,
+  "fraction_interface_hydrophobic": 0.158,
+  "interface_residues_by_buried_area": [
+    "TYR113",
+    "VAL159",
+    "PRO68",
+    "MET106",
+    "PRO156",
+    "PRO157",
+    "SER114",
+    "GLN158",
+    "PHE153",
+    "ASP66",
+    "ASN69",
+    "THR161",
+    "THR149",
+    "HIS163",
+    "ASP110",
+    "ASN155",
+    "ASN109",
+    "THR151",
+    "SER67"
+  ],
+  "note": "delta_sasa is the area the target residue loses when the named partner chains are present. An interface residue is one losing at least 10 A^2. Hydropathy is Kyte-Doolittle; positive is hydrophobic."
+}

@@ -1,0 +1,40 @@
+{
+  "structure": "targets/shoc2/raw/7UPI.cif",
+  "target_chain": "C",
+  "partner_chains": [
+    "A"
+  ],
+  "contact_cutoff_angstrom": 5.0,
+  "target_residues_observed": 505,
+  "interface_residues": 24,
+  "buried_area_target_side_A2": 794.4,
+  "mean_interface_hydropathy": -2.21,
+  "fraction_interface_hydrophobic": 0.167,
+  "interface_residues_by_buried_area": [
+    "ARG288",
+    "ARG177",
+    "TYR131",
+    "TYR198",
+    "ARG200",
+    "LYS109",
+    "MET173",
+    "TYR129",
+    "ARG104",
+    "MET219",
+    "ARG292",
+    "TYR358",
+    "GLU428",
+    "ARG223",
+    "ASN265",
+    "ASP106",
+    "THR242",
+    "GLU155",
+    "ILE241",
+    "VAL405",
+    "GLU406",
+    "GLN269",
+    "LYS383",
+    "LYS449"
+  ],
+  "note": "delta_sasa is the area the target residue loses when the named partner chains are present. An interface residue is one losing at least 10 A^2. Hydropathy is Kyte-Doolittle; positive is hydrophobic."
+}

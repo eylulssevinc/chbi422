@@ -1,0 +1,21 @@
+{
+  "_comment": [
+    "Registry of BoltzGen campaigns. run.slurm takes a campaign id and resolves",
+    "the design specification and generation budget from it.",
+    "num_designs is the number of intermediate candidates generated; budget is",
+    "how many survive into the final ranked, diversity-selected set.",
+    "protocol selects BoltzGen's own defaults for the design modality.",
+    "Binding sites in the specs are in label_seq_id, which is what BoltzGen",
+    "selects on; each spec carries its author-numbering map alongside and was",
+    "verified with 'boltzgen check' before submission."
+  ],
+  "pa_pb1_boltzgen_peptide": {
+    "target": "pa_pb1",
+    "format": "peptide",
+    "description": "Influenza A PA C-terminal domain, peptide binder against the measured native PB1 footprint (6SYI chain A).",
+    "spec": "specs/pa_pb1_peptide.yaml",
+    "protocol": "peptide-anything",
+    "num_designs": 2000,
+    "budget": 100
+  }
+}

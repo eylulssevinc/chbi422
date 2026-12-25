@@ -1,0 +1,9 @@
+{
+  "design_path": "/scratch/esevinc22/chbi422-runs/pa_pb1_bindcraft_minibinder",
+  "binder_name": "PA_PB1_mini",
+  "lengths": [55, 100],
+  "number_of_final_designs": 25,
+  "starting_pdb": "/scratch/esevinc22/chbi422-project/chbi422/targets/pa_pb1/prepared/PA_6SYI_A_target.pdb",
+  "chains": "A",
+  "target_hotspot_residues": "A620,A621,A666,A706,A710"
+}

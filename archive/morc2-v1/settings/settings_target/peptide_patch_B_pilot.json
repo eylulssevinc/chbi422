@@ -1,0 +1,12 @@
+{
+  "design_path": "/scratch/esevinc22/chbi422-runs/peptide_patchB_pilot",
+  "binder_name": "MORC2_patchB_peptide_pilot",
+  "lengths": [
+    15,
+    25
+  ],
+  "number_of_final_designs": 10,
+  "starting_pdb": "/scratch/esevinc22/chbi422-project/chbi422/reference-v1/prepared/MORC2_5OF9_B_protein.pdb",
+  "chains": "B",
+  "target_hotspot_residues": "B207,B208,B227"
+}

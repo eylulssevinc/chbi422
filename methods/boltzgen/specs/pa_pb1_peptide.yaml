@@ -1,0 +1,57 @@
+# BoltzGen design specification
+# Target: PA_6SYI_A_target.cif chain A
+# Binding site: the measured native footprint, every residue losing at least
+# 10 A^2 of solvent-accessible surface to the native partner.
+#
+# Indices below are label_seq_id, which is what BoltzGen selects on. The author
+# numbering used elsewhere in this repository is given alongside; the machine
+# readable version of this table is pa_pb1_peptide_site_map.csv.
+#
+#   label  129  =  author  408  GLN  (33 A^2 buried by the native partner)
+#   label  132  =  author  411  PHE  (16 A^2 buried by the native partner)
+#   label  133  =  author  412  ASN  (48 A^2 buried by the native partner)
+#   label  136  =  author  415  CYS  (23 A^2 buried by the native partner)
+#   label  305  =  author  599  GLU  (12 A^2 buried by the native partner)
+#   label  325  =  author  619  TRP  (26 A^2 buried by the native partner)
+#   label  326  =  author  620  PRO  (78 A^2 buried by the native partner)
+#   label  327  =  author  621  ILE  (58 A^2 buried by the native partner)
+#   label  328  =  author  622  GLY  (23 A^2 buried by the native partner)
+#   label  329  =  author  623  GLU  (56 A^2 buried by the native partner)
+#   label  334  =  author  628  VAL  (17 A^2 buried by the native partner)
+#   label  341  =  author  635  LYS  (24 A^2 buried by the native partner)
+#   label  345  =  author  639  THR  (29 A^2 buried by the native partner)
+#   label  346  =  author  640  LEU  (22 A^2 buried by the native partner)
+#   label  349  =  author  643  LYS  (30 A^2 buried by the native partner)
+#   label  372  =  author  666  LEU  (46 A^2 buried by the native partner)
+#   label  376  =  author  670  GLN  (30 A^2 buried by the native partner)
+#   label  379  =  author  673  ARG  (42 A^2 buried by the native partner)
+#   label  409  =  author  703  ASN  (15 A^2 buried by the native partner)
+#   label  412  =  author  706  TRP  (64 A^2 buried by the native partner)
+#   label  413  =  author  707  PHE  (18 A^2 buried by the native partner)
+#   label  415  =  author  709  SER  (13 A^2 buried by the native partner)
+#   label  416  =  author  710  PHE  (64 A^2 buried by the native partner)
+#   label  419  =  author  713  HIS  (22 A^2 buried by the native partner)
+#
+# Verify before generating:
+#   boltzgen check methods/boltzgen/specs/pa_pb1_peptide.yaml --output checked/
+# then colour the written mmCIF by B-factor and confirm the highlighted surface
+# is the intended one.
+
+entities:
+  # The designed binder: a peptide of 12 to 45 residues, sequence and
+  # structure both generated.
+  - protein:
+      id: P
+      sequence: 12..45
+
+  # The target, held fixed at its deposited coordinates.
+  - file:
+      path: /scratch/esevinc22/chbi422-project/chbi422/targets/pa_pb1/prepared/PA_6SYI_A_target.cif
+      include:
+        - chain:
+            id: A
+      binding_types:
+        - chain:
+            id: A
+            binding: 129,132..133,136,305,325..329,334,341,345..346,349,372,376,379,409,412..413,415..416,419
+      structure_groups: "all"

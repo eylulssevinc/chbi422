@@ -1,0 +1,45 @@
+{
+  "_comment": [
+    "Registry of BindCraft campaigns. run.slurm takes a campaign id from this",
+    "file and resolves the three settings files from it, so a launch never",
+    "depends on a filename convention. expected_hotspot_residues pins the amino",
+    "acid each hotspot must resolve to in the prepared target: check_setup.py",
+    "verifies it against the coordinates, so an edited hotspot string or a",
+    "re-prepared target that shifted cannot start a run unnoticed.",
+    "Hotspots are in author numbering, which is what ColabDesign matches on.",
+    "The reasoning behind each hotspot set is in the target's README."
+  ],
+  "pa_pb1_bindcraft_minibinder": {
+    "target": "pa_pb1",
+    "format": "minibinder",
+    "description": "Influenza A PA C-terminal domain, PB1 N-terminal binding cavity (6SYI chain A).",
+    "settings_target": "settings_target/pa_pb1_minibinder.json",
+    "settings_advanced": "settings_advanced/minibinder_4stage.json",
+    "settings_filters": "settings_filters/relaxed_filters.json",
+    "expected_hotspot_residues": {
+      "A620": "PRO", "A621": "ILE", "A666": "LEU", "A706": "TRP", "A710": "PHE"
+    }
+  },
+  "cbfb_bindcraft_minibinder": {
+    "target": "cbfb_runx1",
+    "format": "minibinder",
+    "description": "Core binding factor beta, RUNX1 Runt-binding surface (1E50 chain D).",
+    "settings_target": "settings_target/cbfb_minibinder.json",
+    "settings_advanced": "settings_advanced/minibinder_4stage.json",
+    "settings_filters": "settings_filters/relaxed_filters.json",
+    "expected_hotspot_residues": {
+      "D17": "PHE", "D100": "PRO", "D101": "MET", "D102": "ILE", "D104": "ASN"
+    }
+  },
+  "eif4e_bindcraft_minibinder": {
+    "target": "eif4e",
+    "format": "minibinder",
+    "description": "eIF4E dorsal groove, the 4E-BP1 and eIF4G helix site (3U7X chain A).",
+    "settings_target": "settings_target/eif4e_minibinder.json",
+    "settings_advanced": "settings_advanced/minibinder_4stage.json",
+    "settings_filters": "settings_filters/relaxed_filters.json",
+    "expected_hotspot_residues": {
+      "A37": "HIS", "A38": "PRO", "A69": "VAL", "A73": "TRP", "A135": "LEU"
+    }
+  }
+}

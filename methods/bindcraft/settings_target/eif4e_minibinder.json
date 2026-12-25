@@ -1,0 +1,9 @@
+{
+  "design_path": "/scratch/esevinc22/chbi422-runs/eif4e_bindcraft_minibinder",
+  "binder_name": "EIF4E_mini",
+  "lengths": [55, 100],
+  "number_of_final_designs": 25,
+  "starting_pdb": "/scratch/esevinc22/chbi422-project/chbi422/targets/eif4e/prepared/EIF4E_3U7X_A_target.pdb",
+  "chains": "A",
+  "target_hotspot_residues": "A37,A38,A69,A73,A135"
+}

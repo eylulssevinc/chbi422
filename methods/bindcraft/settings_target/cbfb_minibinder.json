@@ -1,0 +1,9 @@
+{
+  "design_path": "/scratch/esevinc22/chbi422-runs/cbfb_bindcraft_minibinder",
+  "binder_name": "CBFB_mini",
+  "lengths": [55, 100],
+  "number_of_final_designs": 25,
+  "starting_pdb": "/scratch/esevinc22/chbi422-project/chbi422/targets/cbfb_runx1/prepared/CBFB_1E50_D_target.pdb",
+  "chains": "D",
+  "target_hotspot_residues": "D17,D100,D101,D102,D104"
+}

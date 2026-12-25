@@ -1,0 +1,27 @@
+{
+  "source_structure": "1E50.cif",
+  "resolution_angstrom": 2.6,
+  "target_chain": "D",
+  "observed_residues": 125,
+  "auth_numbering_range": [
+    2,
+    135
+  ],
+  "internal_gaps": [
+    {
+      "after_auth_seq_id": 70,
+      "before_auth_seq_id": 80,
+      "missing_residues": 9
+    }
+  ],
+  "dropped_residues": [],
+  "kept_heteroatoms": [],
+  "observed_sequence": "PRVVPDQRSKFENEEFFRKLSRECEIKYTGFRDRPHEERQARFQNACRDGRSEIAFVATGTNLSLQFFPTPSREYVDLEREAGKVYLKAPMILNGVCVIWKGWIDLQRLDGMGCLEFDEERAQQE",
+  "treatment": "Waters, hydrogens and alternate conformations beyond A removed; listed crystallisation additives removed. No minimisation, no rebuilding, no renumbering. Unobserved residues are absent, not modelled.",
+  "partner_chains": {
+    "C": {
+      "observed_residues": 125,
+      "sequence": "VLADHPGELVRTDSPNFLCSVLPTHWRCNKTLPIAFKVVALGDVPDGTLVTVMAGNDENYSAELRNATAAMKNQVARFNDLRFVGRSGRGKSFTLTITVFTNPPQVATYHRAIKITVDGPREPRR"
+    }
+  }
+}

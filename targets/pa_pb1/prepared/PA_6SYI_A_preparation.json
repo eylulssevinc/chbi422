@@ -1,0 +1,38 @@
+{
+  "source_structure": "6SYI.cif",
+  "resolution_angstrom": 1.6,
+  "target_chain": "A",
+  "observed_residues": 422,
+  "auth_numbering_range": [
+    256,
+    716
+  ],
+  "internal_gaps": [
+    {
+      "after_auth_seq_id": 372,
+      "before_auth_seq_id": 397,
+      "missing_residues": 24
+    },
+    {
+      "after_auth_seq_id": 425,
+      "before_auth_seq_id": 441,
+      "missing_residues": 15
+    }
+  ],
+  "dropped_residues": [
+    "A/EDO802",
+    "A/EDO803",
+    "A/EDO804",
+    "A/EDO805",
+    "A/PGE801"
+  ],
+  "kept_heteroatoms": [],
+  "observed_sequence": "SIEPFLRTTPRPLRLPDGPLCHQRSKFLLMDALKLSIEDPSHEGEGIPLYDAIKCMKTFFGWKEPNIVKPHEKGINPNYLMAWKQVLAELQDIENEEKIPRTKNMKRTSQLKWALGEEPEPRSLASWVQNEFNKACELTDSSWIELMRRNYFTAEVSHCRATEYIMKGVYINTALLNASCAAMDDFQLIPMISKCRTKEGRRKTNLYGFIIKGRSHLRNDTDVVNFVSMEFSLTDPRLEPHKWEKYCVLEIGDMLLRTAIGQVSRPMFLYVRTNGTSKIKMKWGMEMRRCLLQSLQQIESMIEAESSVKEKDMTKEFFENKSETWPIGESPRGVEEGSIGKVCRTLLAKSVFNSLYASPQLEGFSAESRKLLLIVQALRDNLEPGTFDLGGLYEAIEECLINDPWVLLNASWFNSFLTHALK",
+  "treatment": "Waters, hydrogens and alternate conformations beyond A removed; listed crystallisation additives removed. No minimisation, no rebuilding, no renumbering. Unobserved residues are absent, not modelled.",
+  "partner_chains": {
+    "B": {
+      "observed_residues": 10,
+      "sequence": "DYNPYLLFLK"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+PASS: project filters match installed preset: default_filters.json
+PASS: project filters match installed preset: peptide_filters.json
+PASS: minibinder_patch_A_pilot.json: complete supported target keys
+PASS: minibinder_patch_A_pilot.json: source target is chain B
+PASS: minibinder_patch_A_pilot.json: frozen hotspot patch
+PASS: minibinder_patch_A_pilot.json: minibinder length range
+PASS: minibinder_patch_A_pilot.json: positive accepted-design goal
+PASS: minibinder_patch_A_pilot.json: absolute existing target path
+PASS: minibinder_patch_A_pilot.json: 538-position residue mask
+PASS: minibinder_patch_A_pilot.json: hotspot amino-acid identities
+PASS: minibinder_patch_A_pilot.json: absolute output path
+PASS: minibinder_patch_A_smoke.json: complete supported target keys
+PASS: minibinder_patch_A_smoke.json: source target is chain B
+PASS: minibinder_patch_A_smoke.json: frozen hotspot patch
+PASS: minibinder_patch_A_smoke.json: minibinder length range
+PASS: minibinder_patch_A_smoke.json: positive accepted-design goal
+PASS: minibinder_patch_A_smoke.json: absolute existing target path
+PASS: minibinder_patch_A_smoke.json: 538-position residue mask
+PASS: minibinder_patch_A_smoke.json: hotspot amino-acid identities
+PASS: minibinder_patch_A_smoke.json: absolute output path
+PASS: minibinder_patch_B_pilot.json: complete supported target keys
+PASS: minibinder_patch_B_pilot.json: source target is chain B
+PASS: minibinder_patch_B_pilot.json: frozen hotspot patch
+PASS: minibinder_patch_B_pilot.json: minibinder length range
+PASS: minibinder_patch_B_pilot.json: positive accepted-design goal
+PASS: minibinder_patch_B_pilot.json: absolute existing target path
+PASS: minibinder_patch_B_pilot.json: 538-position residue mask
+PASS: minibinder_patch_B_pilot.json: hotspot amino-acid identities
+PASS: minibinder_patch_B_pilot.json: absolute output path
+PASS: peptide_patch_A_pilot.json: complete supported target keys
+PASS: peptide_patch_A_pilot.json: source target is chain B
+PASS: peptide_patch_A_pilot.json: frozen hotspot patch
+PASS: peptide_patch_A_pilot.json: peptide length range
+PASS: peptide_patch_A_pilot.json: positive accepted-design goal
+PASS: peptide_patch_A_pilot.json: absolute existing target path
+PASS: peptide_patch_A_pilot.json: 538-position residue mask
+PASS: peptide_patch_A_pilot.json: hotspot amino-acid identities
+PASS: peptide_patch_A_pilot.json: absolute output path
+PASS: peptide_patch_A_smoke.json: complete supported target keys
+PASS: peptide_patch_A_smoke.json: source target is chain B
+PASS: peptide_patch_A_smoke.json: frozen hotspot patch
+PASS: peptide_patch_A_smoke.json: peptide length range
+PASS: peptide_patch_A_smoke.json: positive accepted-design goal
+PASS: peptide_patch_A_smoke.json: absolute existing target path
+PASS: peptide_patch_A_smoke.json: 538-position residue mask
+PASS: peptide_patch_A_smoke.json: hotspot amino-acid identities
+PASS: peptide_patch_A_smoke.json: absolute output path
+PASS: peptide_patch_B_pilot.json: complete supported target keys
+PASS: peptide_patch_B_pilot.json: source target is chain B
+PASS: peptide_patch_B_pilot.json: frozen hotspot patch
+PASS: peptide_patch_B_pilot.json: peptide length range
+PASS: peptide_patch_B_pilot.json: positive accepted-design goal
+PASS: peptide_patch_B_pilot.json: absolute existing target path
+PASS: peptide_patch_B_pilot.json: 538-position residue mask
+PASS: peptide_patch_B_pilot.json: hotspot amino-acid identities
+PASS: peptide_patch_B_pilot.json: absolute output path
+PASS: separate output directory for each campaign
+PASS: minibinder_pilot.json: complete supported advanced keys
+PASS: minibinder_smoke.json: complete supported advanced keys
+PASS: peptide_pilot.json: complete supported advanced keys
+PASS: peptide_smoke.json: complete supported advanced keys
+PASS: frozen reference checksums
+Python: /home/esevinc22/.conda/envs/BindCraft/bin/python
+PASS: module installed: numpy
+PASS: module installed: pandas
+PASS: module installed: matplotlib
+PASS: module installed: scipy
+PASS: module installed: Bio
+PASS: module installed: jax
+PASS: module installed: jaxlib
+PASS: module installed: colabdesign
+PASS: module installed: pyrosetta
+PASS: AF2 weight file present (size check only): model_1_ptm
+PASS: AF2 weight file present (size check only): model_2_ptm
+PASS: AF2 weight file present (size check only): model_1_multimer_v3
+PASS: AF2 weight file present (size check only): model_2_multimer_v3
+PASS: AF2 weight file present (size check only): model_3_multimer_v3
+PASS: AF2 weight file present (size check only): model_4_multimer_v3
+PASS: AF2 weight file present (size check only): model_5_multimer_v3
+PASS: executable: /scratch/esevinc22/BindCraft/functions/dssp
+PASS: executable: /scratch/esevinc22/BindCraft/functions/DAlphaBall.gcc
+0 failed checks; no design was started.

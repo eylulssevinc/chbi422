@@ -1,0 +1,12 @@
+{
+  "design_path": "/scratch/esevinc22/chbi422-runs/peptide_patchA_smoke",
+  "binder_name": "MORC2_patchA_peptide_smoke",
+  "lengths": [
+    20,
+    20
+  ],
+  "number_of_final_designs": 1,
+  "starting_pdb": "/scratch/esevinc22/chbi422-project/chbi422/reference-v1/prepared/MORC2_5OF9_B_protein.pdb",
+  "chains": "B",
+  "target_hotspot_residues": "B15,B18,B21,B24"
+}

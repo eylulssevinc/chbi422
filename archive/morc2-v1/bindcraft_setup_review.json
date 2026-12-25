@@ -1,0 +1,82 @@
+{
+  "review_date": "2026-12-19",
+  "project_commit_at_review": "827f5004525fa4f527bbc8156820ad9fb611e4f5",
+  "bindcraft_commit": "7713aa0d0d351e4117a8befeb8541f3a8ebd3368",
+  "bindcraft_directory": "/scratch/esevinc22/BindCraft",
+  "reference": "reference-v1",
+  "reference_checksum_verification": "passed",
+  "format": "User requested separate 60-90 aa minibinder and 15-25 aa peptide campaigns.",
+  "advanced_base": "settings_advanced/default_4stage_multimer.json",
+  "pilot_overrides": {
+    "predict_bigbang": true,
+    "force_reject_AA": true,
+    "max_trajectories": 50,
+    "enable_rejection_check": false,
+    "save_design_animations": false,
+    "save_mpnn_fasta": true,
+    "remove_unrelaxed_trajectory": false,
+    "remove_unrelaxed_complex": false,
+    "remove_binder_monomer": false
+  },
+  "filter_base": "settings_filters/default_filters.json",
+  "filter_changes": {},
+  "proposed_budget": {
+    "smoke_gpu_hours": 2,
+    "pilot_gpu_hours_per_patch": 24,
+    "pilot_patches": [
+      "A",
+      "B"
+    ],
+    "pilot_accepted_goal_per_patch": 10,
+    "pilot_relaxed_trajectory_cap_per_patch": 50,
+    "note": "max_trajectories counts Trajectory/Relaxed PDBs, not all attempted trajectories. Wall time is the hard budget. No jobs have been submitted.",
+    "smoke_campaigns": 2,
+    "pilot_campaigns": 4,
+    "total_max_gpu_hours_if_all_jobs_submitted_once": 100
+  },
+  "environment_at_review": {
+    "python": "/home/esevinc22/.conda/envs/BindCraft/bin/python",
+    "missing_modules": [
+      "jax",
+      "jaxlib",
+      "colabdesign",
+      "pyrosetta",
+      "numpy",
+      "Bio"
+    ],
+    "af_weights_in_bindcraft_params": "missing",
+    "dssp_and_dalphaball": "present but not executable"
+  },
+  "files": {
+    "settings_advanced/minibinder_pilot.json": "b40c657835f0eb871d67da0bc766e9a20cc9d66e3b326790ac7fcf2f2562b31d",
+    "settings_advanced/minibinder_smoke.json": "9a12b5747d098c41852f5e9e6980d02fb64af9e8adaf8e192ea582e7f8a0fc63",
+    "settings_advanced/peptide_pilot.json": "79815335a82d70c2829f45fce5ee137ae31386ad00e100f076f53b788b014471",
+    "settings_advanced/peptide_smoke.json": "860049f0f132aac9c3f9e34cb16bff114b33ea23f7737ca091912b660ce1b7ee",
+    "settings_filters/default_filters.json": "4faeae2ed4a78b82ff8f9c3c763985ff0f0b97ebb9e10072d5d572424bb73206",
+    "settings_filters/peptide_filters.json": "61060290c8132bf8bd3b4e4e18c8152ef5bc916f7bdf3ded521dd2aeb2a641a0",
+    "settings_target/minibinder_patch_A_pilot.json": "c7aed89755896f64a75633d7df9b1eb06e6b2534def84a10e06c7d436e870096",
+    "settings_target/minibinder_patch_A_smoke.json": "f29acdd7fccf4e3817dcca6289177c3e45976b8374968f148b9e4ce907e8146b",
+    "settings_target/minibinder_patch_B_pilot.json": "e89b414e9d03c49524df7f3b728758284afd7c17b4e44231dc00eef97ea75127",
+    "settings_target/peptide_patch_A_pilot.json": "b6825a3374099d8a8f7aec34219ee0c5548c9bb1e2c17f94f58cff0a490788aa",
+    "settings_target/peptide_patch_A_smoke.json": "70d2fb68a89fa96c13505967189cb8c4a34407ed555447a10be17c7f49554fb2",
+    "settings_target/peptide_patch_B_pilot.json": "47d061175a628119eb06b8f1cbedb424cd08e4f2c2c8ba36c9c54de2a8e220b7"
+  },
+  "peptide_advanced_base": "settings_advanced/peptide_3stage_multimer.json",
+  "peptide_filter_base": "settings_filters/peptide_filters.json",
+  "peptide_pilot_overrides": {
+    "save_design_animations": false,
+    "save_mpnn_fasta": true,
+    "remove_unrelaxed_trajectory": false,
+    "remove_unrelaxed_complex": false,
+    "remove_binder_monomer": false,
+    "max_trajectories": 50,
+    "enable_rejection_check": false
+  },
+  "gpu_choice": {
+    "gres": "gpu:tesla_a100:1",
+    "partition": "kutem_gpu",
+    "account": "kutem",
+    "qos": "kutem",
+    "vram": "not measured; record with nvidia-smi inside job"
+  }
+}

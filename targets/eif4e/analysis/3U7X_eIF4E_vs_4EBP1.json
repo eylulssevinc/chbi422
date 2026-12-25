@@ -1,0 +1,31 @@
+{
+  "structure": "targets/eif4e/raw/3U7X.cif",
+  "target_chain": "A",
+  "partner_chains": [
+    "C"
+  ],
+  "contact_cutoff_angstrom": 5.0,
+  "target_residues_observed": 187,
+  "interface_residues": 15,
+  "buried_area_target_side_A2": 546.5,
+  "mean_interface_hydropathy": -0.53,
+  "fraction_interface_hydrophobic": 0.333,
+  "interface_residues_by_buried_area": [
+    "TRP73",
+    "GLN40",
+    "VAL69",
+    "LEU135",
+    "GLY139",
+    "HIS37",
+    "PRO38",
+    "GLU132",
+    "GLU140",
+    "ARG186",
+    "LEU39",
+    "LEU131",
+    "ILE138",
+    "ASP143",
+    "GLU70"
+  ],
+  "note": "delta_sasa is the area the target residue loses when the named partner chains are present. An interface residue is one losing at least 10 A^2. Hydropathy is Kyte-Doolittle; positive is hydrophobic."
+}
