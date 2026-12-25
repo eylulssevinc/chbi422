@@ -70,7 +70,10 @@ CDR-loop interfaces.
 ### Running a campaign
 
 Campaigns are named in `methods/<method>/campaigns.json`, which resolves every
-settings file a run needs. A launch never depends on a filename convention.
+settings file a run needs. A launch never depends on a filename convention. The
+predeclared compute budget, hotspots, binder lengths and filter thresholds for
+each round are recorded in [`docs/CAMPAIGN_LOG.md`](docs/CAMPAIGN_LOG.md) before
+generation starts, as the brief requires.
 
 ```bash
 cd methods/bindcraft
